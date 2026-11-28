@@ -44,7 +44,7 @@ def busy():
         if shown:
             QApplication.restoreOverrideCursor()
 
-VERSION = mobase.VersionInfo(0, 11, 0, mobase.ReleaseType.BETA)
+VERSION = mobase.VersionInfo(0, 11, 1, mobase.ReleaseType.BETA)
 MAX_LISTED = 30
 BREAK = chr(10)
 
