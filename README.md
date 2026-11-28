@@ -309,6 +309,8 @@ The plugin reads MO2's own language setting and loads
 folder, so a translated release is still one folder to copy. A `.qm` of the
 same name in MO2's `translations/` folder works too.
 
+Included: Russian, by 64Saratov (subirs on Nexus Mods).
+
 To add a language:
 
 ```bash
